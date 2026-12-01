@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Kunal Rane 👋
 
-<!--
-**kunal-rane-aiml/kunal-rane-aiml** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI/ML Scientist & Engineer | Machine Learning | NLP | Transformers
 
-Here are some ideas to get you started:
+I'm an AI/ML professional with 4+ years of experience working on machine learning, NLP, and end-to-end ML solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building practical AI systems, developing ML pipelines, working with transformer-based models, and turning data into meaningful business outcomes.
+
+### 🔧 Technical Skills
+
+- **Programming:** Python, SQL
+- **Machine Learning:** Scikit-learn, TensorFlow, Keras
+- **Data Processing:** Pandas, NumPy, PySpark
+- **AI & NLP:** Natural Language Processing, Transformers, LLMs
+- **Backend & APIs:** FastAPI, Django REST
+- **Databases:** MongoDB, MySQL, Oracle 10g
+- **Cloud & Tools:** AWS, Docker, Jenkins, Git
+
+### 🚀 Areas of Interest
+
+- End-to-End Machine Learning Pipelines
+- Natural Language Processing
+- Transformer-Based Models
+- Recommendation Systems
+- Generative AI and LLM Applications
+- Model Deployment and MLOps
+
+### 💼 Professional Focus
+
+- Building scalable machine learning workflows
+- Developing data-driven solutions
+- Experimenting with NLP and transformer architectures
+- Deploying and integrating ML models into applications
+
+### 📫 Connect With Me
+
+- **GitHub:** [@kunal-rane-aiml](https://github.com/kunal-rane-aiml)
+
+---
+
+*Always learning, building, and exploring new possibilities in AI and Machine Learning.*
